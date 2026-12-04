@@ -1,0 +1,1 @@
+print((c:=0,rd:=1,sl:=len((f:=open('input.txt')).readline())-1,f.seek(0),g:=[int(t.replace("#","1").replace(".","0"),2)for t in f.read().splitlines()],[([(m:=(1<<rd)+1,[(c:=c+((r1&r2&m).bit_count()==2),m:=m<<1)for k in range(sl-rd)],rd:=rd+1)for j,r2 in enumerate(g[i+1:])],rd:=1)for i,r1 in enumerate(g[:-1])],c)[-1])
